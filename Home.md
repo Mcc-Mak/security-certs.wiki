@@ -1,6 +1,7 @@
 # Security Certs
 
 > **Live site:** https://mcc-mak.github.io/security-certs/
+> **Wiki:** https://github.com/Mcc-Mak/security-certs/wiki
 
 Study notes for two IT security certifications, deployed as a Docsify site (GitHub Pages) and a GitHub Wiki via a seven-job CI/CD pipeline.
 
@@ -8,8 +9,8 @@ Study notes for two IT security certifications, deployed as a Docsify site (GitH
 
 | Exam | Sessions | Chapters | Diagrams | Question Bank |
 | :--- | :--- | :--- | :--- | :--- |
-| [CompTIA Network+ (N10-009)](codebase/comptia-network+/README.md) | 28 | 28 | 1 course diagram | Placeholder |
-| [ISC CISSP](codebase/isc-cissp/README.md) | 34 | 34 | 39 intermediate + 6 SVGs | 12 MCQ sets + 16 result CSVs |
+| [CompTIA Network+ (N10-009)](https://mcc-mak.github.io/security-certs/#/comptia-network+/README) | 28 | 28 | 1 course diagram | Placeholder |
+| [ISC CISSP](https://mcc-mak.github.io/security-certs/#/isc-cissp/README) | 34 | 34 | 39 intermediate + 6 SVGs | 12 MCQ sets + 16 result CSVs |
 
 ## Repository structure
 
@@ -31,7 +32,7 @@ scripts/                     CI/CD helper scripts (validate, build, sync)
 - **Diagrams**: Mermaid fenced code blocks (`graph TD`, `mindmap`, `sequenceDiagram`, etc.)
 - **Encoding**: UTF-8 without BOM
 
-See [AGENTS.md](AGENTS.md) for the full convention guide.
+See [AGENTS.md](https://github.com/Mcc-Mak/security-certs/blob/main/AGENTS.md) for the full convention guide.
 
 ## CI/CD pipeline
 
@@ -44,11 +45,11 @@ dev-001 push
   → pages + wiki + sonar_baseline (parallel, from main)
 ```
 
-All jobs chain in a single workflow run. See [docbase/docs/CICD-Pipeline.md](docbase/docs/CICD-Pipeline.md) for details.
+All jobs chain in a single workflow run. See [docbase/docs/CICD-Pipeline.md](CICD-Pipeline) for details.
 
 ## Engineering documentation
 
-Full engineering docs (SRS, Architecture, CI/CD Pipeline, etc.) live in [`docbase/`](docbase/TOCTREE.md) and are published to the [GitHub Wiki](https://github.com/Mcc-Mak/security-certs/wiki).
+Full engineering docs (SRS, Architecture, CI/CD Pipeline, etc.) live in [`docbase/`](TOCTREE) and are published to the [GitHub Wiki](https://github.com/Mcc-Mak/security-certs/wiki).
 
 ## Getting started
 
@@ -59,7 +60,7 @@ git checkout dev-001
 ./scripts/validate-notes.sh    # verify conventions
 ```
 
-See [docbase/docs/QuickStart.md](docbase/docs/QuickStart.md) for local preview and editing instructions.
+See [docbase/docs/QuickStart.md](QuickStart) for local preview and editing instructions.
 
 ## Versioning
 
